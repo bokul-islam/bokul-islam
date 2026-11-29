@@ -1,40 +1,38 @@
-# 👋 Hello, I'm  Md.Bokul islam
+# 👋 Hello, I'm Md. Bokul Islam
+
 ![Bokul Islam](images/bokul.png)
-- 🔭 web developer
-- 🏠 Living in Dhaka, Bangladesh
-- 📚 I am currenty study in B.sc in CSE at BUBT.
 
-## 👨‍🏫 About Me
+- 💼 Senior Sales Executive at SardarIT
+- 🎓 B.Sc. in Computer Science & Engineering — Bangladesh University of Business and Technology (2025)
+- 🏠 Living in Mirpur, Dhaka, Bangladesh
+- 🌱 Web Developer — WordPress, Shopify, React / Next.js
 
-I am currently pursuing a Bachelor of Science in Computer Science and Engineering (BSc in CSE). My academic journey is focused on exploring the intricate world of software development, algorithms, and computer systems. 
+## 👨‍💼 About Me
 
-## 👨🏽‍💻 My Skills:
+I am a Senior Sales Executive at SardarIT, building client relationships, generating leads, and closing deals. I have a B.Sc. in Computer Science and Engineering and practical skills in web development — WordPress, Shopify, and React/Next.js. I communicate confidently, learn quickly, and work well with others.
 
-### Key Skills & Videos on Web Development:
-html5, css3, bootstrap, javascript, mongodb, mysql, github
+## 🛠️ Skills
 
-### Other Skills:
-c, c++, java, android, python.
+**Web Development:** HTML & CSS, JavaScript, WordPress, Shopify, React / Next.js, Elementor, Responsive Design
+**Sales:** Lead Generation, Proposals & Quotations, Negotiation, Client Relations
+**Tools:** MS Word, MS PowerPoint, Windows, Linux
 
-## 👨🏻‍🎓 Education
+## 🎓 Education
 
-
-- B.Sc. in Computer Science & Engineering  
-  Bangladesh University of Business And Technology, Dhaka, Bangladesh.
--  Diploma in Computer Science 
-  Kushtia Polytechnic Institute .
+- **B.Sc. in Computer Science & Engineering** — Bangladesh University of Business and Technology, 2025 (CGPA 3.71 out of 4.00)
+- **Diploma in Computer Science & Engineering** — Kushtia Polytechnic Institute, 2021 (CGPA 3.52 out of 4.00)
 
 ## 🌐 Languages
 
-- BD Bangla: Native
-- 🏴 English: Advanced
-- IN Hindi: Intermediate
+- Bangla: Native
+- English: Proficient
 
+## 🏆 Hobbies
 
-## 🏆 Sports / Games / Activities / Hobbies
+- 🏏 Cricket, ⚽ Football, 🏸 Badminton
+- 📷 Nature Photography, ✍️ Writing, 📚 Reading
 
-- 🏏 Cricket, ⚽ Football, 🏸 Badminton, 🏐 Volleyball
--  🏃‍♂️ Running, 🚶‍♂️ Walking
-- ✈️ Traveling
+## 📫 Connect with me
 
-
+- 💼 LinkedIn: [linkedin.com/in/bokul-islam-40a392191](https://www.linkedin.com/in/bokul-islam-40a392191)
+- 📧 Email: bokulislam873@gmail.com
