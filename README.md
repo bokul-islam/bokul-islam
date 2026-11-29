@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Md. Bokul Islam
 
-![Bokul Islam](images/bokul.png)
+![Bokul Islam](images/bokul_cv.png)
 
 - 💼 Senior Sales Executive at SardarIT
 - 🎓 B.Sc. in Computer Science & Engineering — Bangladesh University of Business and Technology (2025)
